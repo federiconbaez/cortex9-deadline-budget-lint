@@ -1,0 +1,3 @@
+examples/service/service.go:42:12: DB003: Inventory.Reserve espera hasta 3s pero al contexto le quedan 2s
+examples/service/service.go:45:9: DB003: Payments.Charge espera hasta 4s pero al contexto le quedan 2s
+examples/service/service.go:50:16: DB001: contexto nuevo desde Background/TODO en una función que recibe ctx: se pierden el deadline y la cancelación del llamador
